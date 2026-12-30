@@ -1,0 +1,10 @@
+DedéFit (web) é uma versão modificada e não comercial do openGym v1.4.7, de Duarte Santos.
+Licença: GNU AGPL v3.0 ou posterior (veja ../LICENSE). Avisos de terceiros: ../NOTICE.md.
+
+Código-fonte desta versão:
+  1. git clone https://github.com/DuarteSantos8/openGym && cd openGym && git checkout v1.4.7
+  2. git apply --binary dedefit.patch      (o arquivo ao lado deste)
+  3. cd frontend && npm ci && node scripts/mimo/build.mjs <pasta pessoal> <pasta de saída>
+
+As animações dos exercícios são de Aliaksandr Makatserchyk, Gym visual (gymvisual.com), sem alteração,
+em 180 px, e não são cobertas pela AGPL. Veja ../NOTICE.md antes de reutilizar.
